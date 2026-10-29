@@ -1,0 +1,20 @@
+{
+ "total": 125,
+ "name": "125+ Hacker Houses Around the World",
+ "by_region": {
+  "Latin America": 15,
+  "Africa": 5,
+  "Asia": 17,
+  "Europe": 18,
+  "North America": 64,
+  "Oceania": 1,
+  "Global": 5
+ },
+ "by_type": {
+  "Permanent": 75,
+  "Event / pop-up": 27,
+  "Cohort": 23
+ },
+ "countries": 34,
+ "covers": 117
+}
