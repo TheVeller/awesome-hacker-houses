@@ -1,20 +1,107 @@
 {
- "total": 125,
- "name": "125+ Hacker Houses Around the World",
- "by_region": {
-  "Latin America": 15,
-  "Africa": 5,
-  "Asia": 17,
-  "Europe": 18,
-  "North America": 64,
-  "Oceania": 1,
-  "Global": 5
- },
- "by_type": {
-  "Permanent": 75,
-  "Event / pop-up": 27,
-  "Cohort": 23
- },
- "countries": 34,
- "covers": 117
+  "generated": "2026-11-10 (America/Lima)",
+  "product_name": "125+ Hacker Houses Around the World",
+  "total": 130,
+  "previous_snapshot_2026-10-29": 125,
+  "added_2026-11-10": [
+    "The Bridge",
+    "Commons Hub",
+    "Invisible Garden",
+    "Zelar City",
+    "Futura Camp"
+  ],
+  "descriptions_translated_to_english": 46,
+  "by_verification_status": {
+    "verified": 122,
+    "link_error": 2,
+    "blocked": 2,
+    "gone": 2,
+    "unverified": 2
+  },
+  "by_house_status": {
+    "unknown": 121,
+    "closed": 9
+  },
+  "by_type": {
+    "Cohort": 24,
+    "Permanent": 76,
+    "Event / pop-up": 30
+  },
+  "by_region": {
+    "Global": 6,
+    "North America": 65,
+    "Europe": 21,
+    "Asia": 17,
+    "Latin America": 15,
+    "Africa": 5,
+    "Oceania": 1
+  },
+  "by_category": {
+    "AI": 18,
+    "Bio & Longevity": 5,
+    "Coliving & Remote Work": 14,
+    "Crypto & Web3": 23,
+    "Deep Tech & Robotics": 16,
+    "Founders & Startups": 29,
+    "Pop-up Cities & Villages": 14,
+    "Public Goods & Open Source": 1,
+    "Students & Research": 10
+  },
+  "countries": 34,
+  "country_list": [
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Belgium",
+    "Brazil",
+    "Canada",
+    "Colombia",
+    "Finland",
+    "France",
+    "Germany",
+    "Honduras",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Kenya",
+    "Malaysia",
+    "Malta",
+    "Mexico",
+    "Montenegro",
+    "Netherlands",
+    "Nigeria",
+    "Peru",
+    "Portugal",
+    "Romania",
+    "Singapore",
+    "South Korea",
+    "Spain",
+    "Switzerland",
+    "Tanzania",
+    "Thailand",
+    "Turkey",
+    "United Kingdom",
+    "United States",
+    "Vietnam"
+  ],
+  "covers": 117,
+  "notion_read_only_2026-11-10": {
+    "page": "https://app.notion.com/p/408da2435b46812181a2ecca3160a519",
+    "database": "https://app.notion.com/p/81413ef32f244d75b57bb42c65c03a61",
+    "data_source": "collection://b7e3f329-28b3-4d52-81ce-34d8110c9055",
+    "rows": 125,
+    "by_estado": {
+      "Borrador": 125
+    },
+    "published": 0
+  },
+  "notion_live_after_en_2026-11-10": {
+    "rows": 130,
+    "by_status_label": {
+      "Borrador (Draft)": 130
+    },
+    "published": 0,
+    "schema": "English property names; option labels still Spanish pending browser pass",
+    "checked": "2026-11-10 ~07:45 America/Lima"
+  }
 }

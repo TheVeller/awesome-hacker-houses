@@ -121,3 +121,8 @@ Each cover is the house's own og:image or a screenshot of its public website, ta
 | vitalist-bay | [Vitalist Bay](https://vitalistbay.com) |  |
 | viva-city | [Viva City](https://viva.city) | og:image de viva.city |
 | funding-the-commons-residency | [Funding the Commons Residency](https://fundingthecommons.io) | og:image de fundingthecommons.io |
+
+## 2026-11-10 package note
+
+Copied 117 existing credited covers into this local package. No new covers were downloaded in this pass.
+New rows without a cover (gap, left empty; no stock or AI images): zelar-city, commons-hub, futura-camp, invisible-garden, r-house, waterloo-blockchain-ethglobal-nyc-hacker-house, fr8, south-park-commons, founder-haus-residency, the-bridge, zo-house, zuzalu, draper-university.
