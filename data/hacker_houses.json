@@ -65,7 +65,7 @@
   {
     "slug": "ai-community-house",
     "name": "AI Community House",
-    "description": "A community house with rooms for AI builders in San Francisco.",
+    "description": "",
     "category": "AI",
     "type": "Permanent",
     "house_status": "unknown",
@@ -80,13 +80,13 @@
     "source_url": "https://aicommunityhouse.com/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "First check failed TLS from this environment; official site was fetched successfully on 2026-11-10 via an alternate public fetch.",
+    "verification_note": "First check failed TLS from this environment; official site was fetched successfully on 2026-11-10 via an alternate public fetch. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
     "slug": "alexandria",
     "name": "Alexandria",
-    "description": "Munich's hackerhouse for ML engineers and technical founders, hosting research circles with original paper authors in collaboration with Google DeepMind, Stanford, and Cambridge.",
+    "description": "Hackerhouse Alexandria in Munich brings together STEM students and technical founders through research circles with paper authors and community coworking sessions.",
     "category": "AI",
     "type": "Permanent",
     "house_status": "unknown",
@@ -149,7 +149,7 @@
   {
     "slug": "c-house-harvard",
     "name": "C House (Harvard)",
-    "description": "Lucas Chu is a serial founder, prev. backed by Mark Cuban, A16Z, HF0, and the Fulbright Scholarship",
+    "description": "",
     "category": "AI",
     "type": "Permanent",
     "house_status": "unknown",
@@ -164,7 +164,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
@@ -191,7 +191,7 @@
   {
     "slug": "edge-esmeralda",
     "name": "Edge Esmeralda",
-    "description": "A month-long gathering in Sonoma County for 1,000+ people building a brighter future, covering AI, health, governance, art, and new urbanism.",
+    "description": "A month-long pop-up village in Healdsburg, California, for builders, researchers, and founders (2026 edition: May 30 to June 27).",
     "category": "AI",
     "type": "Permanent",
     "house_status": "unknown",
@@ -317,7 +317,7 @@
   {
     "slug": "noisebridge",
     "name": "Noisebridge",
-    "description": "Internationally renowned anarchist hackerspace founded 2007.",
+    "description": "",
     "category": "AI",
     "type": "Permanent",
     "house_status": "unknown",
@@ -332,7 +332,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
@@ -485,7 +485,7 @@
   {
     "slug": "bungalow",
     "name": "Bungalow",
-    "description": "Early-career professionals coliving across multiple SF neighborhoods.",
+    "description": "Bungalow is a room and home rental platform.",
     "category": "Coliving & Remote Work",
     "type": "Permanent",
     "house_status": "unknown",
@@ -506,7 +506,7 @@
   {
     "slug": "cabin",
     "name": "Cabin",
-    "description": "Decentralized network city for remote workers.",
+    "description": "Cabin built a network city of modern villages: globally distributed coliving neighborhoods united by shared culture, economy, and governance.",
     "category": "Coliving & Remote Work",
     "type": "Permanent",
     "house_status": "unknown",
@@ -548,7 +548,7 @@
   {
     "slug": "embassy-sf",
     "name": "Embassy SF",
-    "description": "5,850 sq ft mansion housing ~20 residents.",
+    "description": "Part of Embassy Network, a network of place-based communities experimenting with new forms of governance and solidarity.",
     "category": "Coliving & Remote Work",
     "type": "Permanent",
     "house_status": "unknown",
@@ -653,7 +653,7 @@
   {
     "slug": "lightandmatter",
     "name": "LightandMatter",
-    "description": "SF coliving for ambitious builders.",
+    "description": "Light and Matter is a house for people with ideas, people with questions, and people who like to make things.",
     "category": "Coliving & Remote Work",
     "type": "Permanent",
     "house_status": "unknown",
@@ -674,7 +674,7 @@
   {
     "slug": "ollie",
     "name": "Ollie",
-    "description": "10-15 residents, early-stage founders & engineers.",
+    "description": "",
     "category": "Coliving & Remote Work",
     "type": "Permanent",
     "house_status": "unknown",
@@ -689,7 +689,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
@@ -758,7 +758,7 @@
   {
     "slug": "the-archive",
     "name": "The Archive",
-    "description": "Long-term coliving for knowledge workers.",
+    "description": "The Archive is a long-term coliving house near Dolores Park in San Francisco.",
     "category": "Coliving & Remote Work",
     "type": "Permanent",
     "house_status": "unknown",
@@ -905,7 +905,7 @@
   {
     "slug": "hacker-house-aleph-ethereum-lima",
     "name": "Hacker House Aleph · Ethereum Lima",
-    "description": "A hacker house in Peru, organized with Aleph Hackathon and Ethereum Lima, for builders to live and build together.",
+    "description": "Peru Hub of the Aleph Hackathon: a day to connect with Web3 and Web2 builders, form teams, and build on blockchain (22 Aug 2026).",
     "category": "Crypto & Web3",
     "type": "Event / pop-up",
     "house_status": "unknown",
@@ -1283,7 +1283,7 @@
   {
     "slug": "calculus-house",
     "name": "Calculus House",
-    "description": "A 90-day launchpad for high-agency biotech and deep science researchers in Pacific Heights.",
+    "description": "",
     "category": "Deep Tech & Robotics",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1298,13 +1298,13 @@
     "source_url": "https://houses.vic.ceo/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
     "slug": "deep-science-ventures",
     "name": "Deep Science Ventures",
-    "description": "Venture builder creating companies at the convergence of sciences.",
+    "description": "Deep Science Ventures is a venture creator that combines scientific knowledge and founder-type scientists into high-impact ventures.",
     "category": "Deep Tech & Robotics",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1367,7 +1367,7 @@
   {
     "slug": "hf0-residency",
     "name": "HF0 Residency",
-    "description": "An elite 12-week live-in residency for just 10 of the world's top technical repeat founders.",
+    "description": "HF0 is a residency for repeat founders, run in batches that end with a demo day.",
     "category": "Deep Tech & Robotics",
     "type": "Cohort",
     "house_status": "unknown",
@@ -1388,7 +1388,7 @@
   {
     "slug": "homebrew",
     "name": "Homebrew",
-    "description": "A hybrid research lab, experimental college, hackerspace, and social club in NYC inspired by the original Homebrew Computer Club.",
+    "description": "homebrew is a science and technology residency.",
     "category": "Deep Tech & Robotics",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1430,7 +1430,7 @@
   {
     "slug": "newlab",
     "name": "Newlab",
-    "description": "84,000 sq ft hardware/deep-tech innovation hub.",
+    "description": "Newlab is a venture platform for startups building critical technologies.",
     "category": "Deep Tech & Robotics",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1493,7 +1493,7 @@
   {
     "slug": "rainbow-mansion",
     "name": "Rainbow Mansion",
-    "description": "One of Silicon Valley's original intentional communities and hacker houses, founded circa 2008.",
+    "description": "The Rainbow Mansion is an intentional community of people working to optimize the galaxy.",
     "category": "Deep Tech & Robotics",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1556,7 +1556,7 @@
   {
     "slug": "south-park-commons",
     "name": "South Park Commons",
-    "description": "Get from -1 to 0. SPC is community for the most talented technologists, builders, and domain-experts figuring out what",
+    "description": "Get from -1 to 0. SPC is community for the most talented technologists, builders, and domain-experts.",
     "category": "Deep Tech & Robotics",
     "type": "Cohort",
     "house_status": "unknown",
@@ -1640,7 +1640,7 @@
   {
     "slug": "actioners",
     "name": "Actioners",
-    "description": "A purpose-driven hacker house for founders determined to leave their mark.",
+    "description": "",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1655,13 +1655,13 @@
     "source_url": "https://houses.vic.ceo/ | https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "gone",
-    "verification_note": "https://www.livetheresidency.com/residencies returned HTTP 404 on 2026-11-10 (this was the recorded URL for Actioners). The parent program site https://www.livetheresidency.com/ is live. The path was not replaced with a guessed URL.",
+    "verification_note": "https://www.livetheresidency.com/residencies returned HTTP 404 on 2026-11-10 (this was the recorded URL for Actioners). The parent program site https://www.livetheresidency.com/ is live. The path was not replaced with a guessed URL. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "404"
   },
   {
     "slug": "antler-residency-europe",
     "name": "Antler Residency Europe",
-    "description": "Antler's combined European founder residency spanning Amsterdam, Berlin, and Munich — one of the world's most selective programs.",
+    "description": "Antler's founder residency program in Europe, run by the early-stage investor that backs founders from inception.",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1682,7 +1682,7 @@
   {
     "slug": "antler-residency-nairobi",
     "name": "Antler Residency Nairobi",
-    "description": "Antler's East Africa founder residency in Nairobi — a 10-week program where founders build new startups from scratch with co-founder matching and seed investment.",
+    "description": "Antler's founder residency in Nairobi, run by the early-stage investor that backs founders from inception.",
     "category": "Founders & Startups",
     "type": "Cohort",
     "house_status": "unknown",
@@ -1703,7 +1703,7 @@
   {
     "slug": "antler-residency-singapore",
     "name": "Antler Residency Singapore",
-    "description": "Antler's flagship Southeast Asia founder residency — a highly selective program where founders build startups from scratch over 10 weeks, with co-founder matching, investment, and a global alumni netw",
+    "description": "Antler's founder residency in Singapore, offering capital, mentorship, and a global network to early-stage founders.",
     "category": "Founders & Startups",
     "type": "Cohort",
     "house_status": "unknown",
@@ -1766,7 +1766,7 @@
   {
     "slug": "casa-bernarda",
     "name": "Casa Bernarda",
-    "description": "A premier hacker house in Mérida, Yucatán — a restored colonial house with 3 private bedrooms, high-speed WiFi, and coffee shop access in Mexico's safest city.",
+    "description": "",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1781,7 +1781,7 @@
     "source_url": "https://houses.vic.ceo/ | https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "unverified",
-    "verification_note": "TLS handshake failed from this environment on 2026-11-10 (several domains resolved through a 198.18.0.1 interceptor). Not treated as a dead site.",
+    "verification_note": "TLS handshake failed from this environment on 2026-11-10 (several domains resolved through a 198.18.0.1 interceptor). Not treated as a dead site. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": ""
   },
   {
@@ -1892,7 +1892,7 @@
   {
     "slug": "hacker-paradise",
     "name": "Hacker Paradise",
-    "description": "Hacker Paradise — built on Replit. Update this description to reflect the app.",
+    "description": "",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1907,7 +1907,7 @@
     "source_url": "https://houses.vic.ceo/ | https://www.hackerparadise.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
@@ -1976,7 +1976,7 @@
   {
     "slug": "hive-coliving-sf",
     "name": "Hive Coliving SF",
-    "description": "A co-living space in San Francisco specifically for techpreneurs, hackers, and founders, with a community focused on startup building and innovation.",
+    "description": "Furnished shared coliving housing in San Francisco with flexible terms and a built-in social network.",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -1997,7 +1997,7 @@
   {
     "slug": "launch-mafia-hacker-house",
     "name": "Launch Mafia Hacker House",
-    "description": "Peru's first pop-up hacker house: four days and three nights (Thursday 22 to Sunday 25 October) living with founders, builders, and tech community leaders.",
+    "description": "Hacker house by Launch Mafia, the Arequipa indie hacker community that builds and launches SaaS without VCs. Huancayo edition, 22–25 Oct 2026.",
     "category": "Founders & Startups",
     "type": "Event / pop-up",
     "house_status": "unknown",
@@ -2060,7 +2060,7 @@
   {
     "slug": "satellite-sf",
     "name": "Satellite SF",
-    "description": "A short-term launching pad and overflow extension of Mission Control SF, giving a handful of founders a temporary base in San Francisco.",
+    "description": "",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -2075,7 +2075,7 @@
     "source_url": "https://houses.vic.ceo/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
@@ -2102,7 +2102,7 @@
   {
     "slug": "startup-embassy",
     "name": "Startup Embassy",
-    "description": "The oldest entrepreneurial co-living in Silicon Valley, founded in 2012, providing a soft landing for international tech entrepreneurs.",
+    "description": "",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -2117,7 +2117,7 @@
     "source_url": "https://houses.vic.ceo/ | https://www.startupembassy.com/",
     "verified_at": "2026-11-10",
     "verification_status": "link_error",
-    "verification_note": "Official URL returned HTTP 526 (Cloudflare origin SSL) on 2026-11-10. Not treated as confirmed dead after a single check.",
+    "verification_note": "Official URL returned HTTP 526 (Cloudflare origin SSL) on 2026-11-10. Not treated as confirmed dead after a single check. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "526"
   },
   {
@@ -2165,7 +2165,7 @@
   {
     "slug": "the-residency-vienna",
     "name": "The Residency Vienna",
-    "description": "A 5,000 sq ft penthouse in Vienna for futurists, entrepreneurs, and thinkers building ambitious projects.",
+    "description": "",
     "category": "Founders & Startups",
     "type": "Permanent",
     "house_status": "unknown",
@@ -2180,7 +2180,7 @@
     "source_url": "https://houses.vic.ceo/ | https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "gone",
-    "verification_note": "https://www.livetheresidency.com/vienna returned HTTP 404 on 2026-11-10. The parent program site https://www.livetheresidency.com/ is live. The Vienna-specific page was not replaced with a guessed URL.",
+    "verification_note": "https://www.livetheresidency.com/vienna returned HTTP 404 on 2026-11-10. The parent program site https://www.livetheresidency.com/ is live. The Vienna-specific page was not replaced with a guessed URL. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "404"
   },
   {
@@ -2207,7 +2207,7 @@
   {
     "slug": "aleph-pop-up-city-crecimiento",
     "name": "Aleph Pop-Up City (Crecimiento)",
-    "description": "A one-month Crecimiento pop-up city in Buenos Aires for builders in crypto, AI, and emerging technology.",
+    "description": "One month of building, connecting, and creating with founders, engineers, and dreamers in Buenos Aires.",
     "category": "Pop-up Cities & Villages",
     "type": "Event / pop-up",
     "house_status": "unknown",
@@ -2270,7 +2270,7 @@
   {
     "slug": "edge-city",
     "name": "Edge City",
-    "description": "Cash-flow-positive popup villages, 1-2 months long.",
+    "description": "Edge City convenes people working at the frontiers of tech, science, and society in popup villages across the globe.",
     "category": "Pop-up Cities & Villages",
     "type": "Event / pop-up",
     "house_status": "unknown",
@@ -2543,7 +2543,7 @@
   {
     "slug": "draper-university",
     "name": "Draper University",
-    "description": "Tim Draper's entrepreneurship school.",
+    "description": "",
     "category": "Students & Research",
     "type": "Cohort",
     "house_status": "unknown",
@@ -2558,7 +2558,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
@@ -2606,7 +2606,7 @@
   {
     "slug": "nucleate-dojohouse",
     "name": "Nucleate DojoHouse",
-    "description": "A summer hacker house in Boston for undergraduate students building in biotech, part of the Nucleate Dojo program.",
+    "description": "Boston-based summer hacker house for ambitious undergrads in biotech, run by Nucleate Dojo",
     "category": "Students & Research",
     "type": "Permanent",
     "house_status": "unknown",
@@ -2669,7 +2669,7 @@
   {
     "slug": "the-inventors-residency",
     "name": "The Inventors Residency",
-    "description": "A 3-to-6-month cohort-based residency combining housing and coworking for ambitious builders, described as 'college meets accelerator'.",
+    "description": "The college experience for entrepreneurs & builders: live and work with others just like you.",
     "category": "Students & Research",
     "type": "Cohort",
     "house_status": "unknown",
@@ -2690,7 +2690,7 @@
   {
     "slug": "totalism-hackbase",
     "name": "Totalism Hackbase",
-    "description": "One of Europe's oldest hackbases — a live-in hackerspace and open infrastructure project in Lanzarote, Canary Islands, operating since 2011.",
+    "description": "",
     "category": "Students & Research",
     "type": "Permanent",
     "house_status": "unknown",
@@ -2705,13 +2705,13 @@
     "source_url": "https://houses.vic.ceo/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10.",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
     "http_status": "200"
   },
   {
     "slug": "vitalia",
     "name": "Vitalia",
-    "description": "Popup city for longevity biotech in Prospera special economic zone.",
+    "description": "A pop-up city in Roatán, Honduras, seeding a hub for longevity biotech acceleration.",
     "category": "Students & Research",
     "type": "Event / pop-up",
     "house_status": "unknown",
