@@ -1,10 +1,9 @@
 # Cover image sources
 
-Each cover is the house's own og:image or a screenshot of its public website, taken on the check date. Rights belong to each house; ask and we remove it.
+Each cover is a real photo of the house, else the site's official og:image / link preview, else its official logo. Never stock or AI images. Rights belong to each house; ask and we remove it.
 
 | Slug | House | Source |
 |---|---|---|
-| casa-bernarda | [Casa Bernarda](https://hackerhousemerida.com) |  |
 | launch-mafia-hacker-house | [Launch Mafia Hacker House](https://luma.com/launch-mafia) | og:image de luma.com |
 | antler-residency-nairobi | [Antler Residency Nairobi](https://www.antler.co/residency/kenya) | og:image de antler.co |
 | hackhouse-africa | [Hackhouse Africa](https://www.hackhouse.africa) | og:image de hackhouse.africa |
@@ -24,7 +23,6 @@ Each cover is the house's own og:image or a screenshot of its public website, ta
 | hive-coliving-sf | [Hive Coliving SF](https://www.hivecolivingsf.com) |  |
 | mission-control-sf | [Mission Control SF](https://www.missioncontrol.house) | og:image de missioncontrol.house |
 | recurse-center | [Recurse Center](https://www.recurse.com) | og:image de recurse.com |
-| satellite-sf | [Satellite SF](https://satellitesf.com) |  |
 | socratica | [Socratica](https://www.socratica.info) | og:image de socratica.info |
 | startup-embassy | [Startup Embassy](https://www.startupembassy.com) |  |
 | the-foundry | [The Foundry](https://foundry.today/houses) | og:image de foundry.today |
@@ -38,14 +36,14 @@ Each cover is the house's own og:image or a screenshot of its public website, ta
 | clujhouse | [Clujhouse](https://clujhouse.com) | og:image de clujhouse.com |
 | agi-house | [AGI House](https://www.agihouse.org) | og:image de agihouse.org |
 | agi-house-sf | [AGI House SF](https://agihouse.ai) | og:image de agihouse.ai |
-| ai-community-house | [AI Community House](https://aicommunityhouse.com/) |  |
+| ai-community-house | [AI Community House](https://aicommunityhouse.com/) | official logo, 2026-11-30 (America/Lima): https://aicommunityhouse.com/wp-content/uploads/2023/06/logo-ai-community-house.png |
 | bili-house | [Bili House](https://www.joinbili.com) | og:image de joinbili.com |
 | c-house-harvard | [C House (Harvard)](https://harvard.co) | og:image de harvard.co |
 | edge-esmeralda | [Edge Esmeralda](https://www.edgeesmeralda.com) | og:image de edgeesmeralda.com |
 | genesis-house | [Genesis House](https://sfgenesis.house) | og:image de sfgenesis.house |
 | incepto-house | [Incepto House](https://incepto.house) |  |
 | mars-college | [Mars College](https://mars.college) | og:image de mars.college |
-| noisebridge | [Noisebridge](https://www.noisebridge.net) |  |
+| noisebridge | [Noisebridge](https://www.noisebridge.net) | official logo, 2026-11-30 (America/Lima): https://noisebridge.net/favicon.ico |
 | the-ai-house | [The AI House](https://theaihouse.ai/) | og:image de theaihouse.ai |
 | agartha | [Agartha](https://agartha.one) |  |
 | hacker-house-aleph-ethereum-lima | [Hacker House Aleph · Ethereum Lima](https://luma.com/e9y3gvou) | og:image de luma.com |
@@ -73,7 +71,7 @@ Each cover is the house's own og:image or a screenshot of its public website, ta
 | magic-island | [Magic Island](https://magicisland.xyz) | og:image de magicisland.xyz |
 | burn-city | [Burn City](https://burn.city) | og:image de burn.city |
 | network-school | [Network School](https://ns.com) | og:image de ns.com |
-| xenoria-city | [Xenoria City](https://xenoriacity.com) |  |
+| xenoria-city | [Xenoria City](https://xenoriacity.com) | official Luma calendar og:image (real photo of the house), 2026-11-30 (America/Lima): https://images.lumacdn.com/uploads/er/801e790c-8d78-49e8-8a84-262c57243013.jpg |
 | zucity-japan | [ZuCity Japan](https://zucity.org) | og:image de zucity.org |
 | cocohub | [Cocohub](https://cocohub.io) | og:image de cocohub.io |
 | open-source-village | [Open Source Village](https://opensourcevillage.org) | og:image de opensourcevillage.org |
@@ -121,8 +119,36 @@ Each cover is the house's own og:image or a screenshot of its public website, ta
 | vitalist-bay | [Vitalist Bay](https://vitalistbay.com) |  |
 | viva-city | [Viva City](https://viva.city) | og:image de viva.city |
 | funding-the-commons-residency | [Funding the Commons Residency](https://fundingthecommons.io) | og:image de fundingthecommons.io |
+| zelar-city | [Zelar City](https://zelar.city/) | official og:image, 2026-11-30 (America/Lima): https://cdn.prod.website-files.com/66ccd6f1df52a9bbb43d7d0c/66ccd704082c56b70ca917a7_gall1.png |
+| commons-hub | [Commons Hub](https://commons-hub.at/) | official site photo (hero), 2026-11-30 (America/Lima): https://commons-hub.at/img/hero-1.webp |
+| futura-camp | [Futura Camp](https://futura.camp/) | official og:image, 2026-11-30 (America/Lima): https://framerusercontent.com/images/sJiUbO5I8dvxpU2WIJhPXWVZagY.png |
+| invisible-garden | [Invisible Garden](https://invisible.garden/) | official wordmark, 2026-11-30 (America/Lima): https://invisible.garden/images/logo/wordmark.svg |
+| r-house | [R-House](https://www.rhouse.nyc) | official site photo of the house interior, 2026-11-30 (America/Lima): https://image.typedream.com/cdn-cgi/image/width=1920,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/42d80c94-3dad-43ee-a71d-728f76aa30ff_RHouse_jpg.jpg?bucket=document |
+| waterloo-blockchain-ethglobal-nyc-hacker-house | [Waterloo Blockchain ETHGlobal NYC Hacker House](https://www.linkedin.com/posts/waterlooblockchain_waterlooblockchain-ethglobal-ethglobalnyc-activity-7442597348561670145-tP-J) | official LinkedIn post og:image, 2026-11-30 (America/Lima): https://media.licdn.com/dms/image/v2/D4E22AQErr-CHxdX_eg/feedshare-image-high-res/B4EZ0lq2j2I8AY-/0/1774453484115?e=2147483647&v=beta&t=wwavIsOJZgXN28TfoHhruhXlYNbyeNJLjYnwMU0RhMo |
+| fr8 | [FR8](https://fr8.so) | official site photo (hero), 2026-11-30 (America/Lima): https://fr8.so/assets/hero.webp |
+| south-park-commons | [South Park Commons](https://www.southparkcommons.com) | official logo, 2026-11-30 (America/Lima): https://www.southparkcommons.com/assets/icons/spc-gold-256.png |
+| founder-haus-residency | [Founder Haus (Residency)](https://es.linkedin.com/posts/levivazquez_founderon-activity-7493303991720660992-1Z_T) | official LinkedIn post og:image, 2026-11-30 (America/Lima): https://media.licdn.com/dms/image/v2/D5622AQH96sEK1eodSg/feedshare-image-high-res/B56Z_2QRWNJMAU-/0/1786542888665?e=2147483647&v=beta&t=g-w2NWASwZUgDPtT5ldOWHgieQaqMOzMvcegwr9oBEs |
+| the-bridge | [The Bridge](https://www.join-thebridge.com/) | official logo, 2026-11-30 (America/Lima): https://www.join-thebridge.com/logo.png |
+| zo-house | [Zo House](https://zo.house) | official gallery photo of the house interior, 2026-11-30 (America/Lima): https://proxy.cdn.zo.xyz/gallery/media/images/8d232f1b-c9a6-4f92-adc4-2764fbf87093_20260414114441.png |
+| zuzalu | [Zuzalu](https://zuzalu.city) | official logo, 2026-11-30 (America/Lima): https://www.zuzalu.city/header/logoWithText.png |
+| draper-university | [Draper University](https://draperuniversity.com) | official logo, 2026-11-30 (America/Lima): https://draperuniversity.com/assets/draper_logo.5ee21044.svg |
 
 ## 2026-11-10 package note
 
-Copied 117 existing credited covers into this local package. No new covers were downloaded in this pass.
-New rows without a cover (gap, left empty; no stock or AI images): zelar-city, commons-hub, futura-camp, invisible-garden, r-house, waterloo-blockchain-ethglobal-nyc-hacker-house, fr8, south-park-commons, founder-haus-residency, the-bridge, zo-house, zuzalu, draper-university.
+Copied 117 existing credited covers into this local package. No new covers were downloaded in that pass.
+
+## 2026-11-30 cover audit (America/Lima)
+
+Replaced 3 challenge/error screenshots with official assets (source URL + date in the table above):
+- ai-community-house: Cloudflare challenge → official logo
+- xenoria-city: Cloudflare challenge → official Luma calendar og:image (real photo of the house)
+- noisebridge: Anubis / Access Denied wiki screenshot → official logo (favicon from noisebridge.net)
+
+Removed 2 covers whose official domains were parked (GoDaddy) and for which no honest official photo, og:image, or logo could be recovered:
+- casa-bernarda (hackerhousemerida.com)
+- satellite-sf (satellitesf.com; house shut down)
+
+Added official covers for all 13 houses that previously had none, following the same rule.
+
+Houses now without a cover (2 of 130): casa-bernarda, satellite-sf.
+Cover count after this pass: 128/130.
