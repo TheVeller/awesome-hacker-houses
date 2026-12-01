@@ -80,7 +80,7 @@
     "source_url": "https://aicommunityhouse.com/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "First check failed TLS from this environment; official site was fetched successfully on 2026-11-10 via an alternate public fetch. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "First check failed TLS from this environment; official site was fetched successfully on 2026-11-10 via an alternate public fetch. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {
@@ -164,7 +164,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {
@@ -332,7 +332,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {
@@ -689,7 +689,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {
@@ -1298,7 +1298,7 @@
     "source_url": "https://houses.vic.ceo/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {
@@ -1655,7 +1655,7 @@
     "source_url": "https://houses.vic.ceo/ | https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "gone",
-    "verification_note": "https://www.livetheresidency.com/residencies returned HTTP 404 on 2026-11-10 (this was the recorded URL for Actioners). The parent program site https://www.livetheresidency.com/ is live. The path was not replaced with a guessed URL. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "https://www.livetheresidency.com/residencies returned HTTP 404 on 2026-11-10 (this was the recorded URL for Actioners). The parent program site https://www.livetheresidency.com/ is live. The path was not replaced with a guessed URL. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "404"
   },
   {
@@ -1886,7 +1886,7 @@
     "source_url": "https://houses.vic.ceo/ | https://www.hackerparadise.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {
@@ -2075,7 +2075,7 @@
     "source_url": "https://houses.vic.ceo/ | https://www.startupembassy.com/",
     "verified_at": "2026-11-10",
     "verification_status": "link_error",
-    "verification_note": "Official URL returned HTTP 526 (Cloudflare origin SSL) on 2026-11-10. Not treated as confirmed dead after a single check. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned HTTP 526 (Cloudflare origin SSL) on 2026-11-10. Not treated as confirmed dead after a single check. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "526"
   },
   {
@@ -2138,7 +2138,7 @@
     "source_url": "https://houses.vic.ceo/ | https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "gone",
-    "verification_note": "https://www.livetheresidency.com/vienna returned HTTP 404 on 2026-11-10. The parent program site https://www.livetheresidency.com/ is live. The Vienna-specific page was not replaced with a guessed URL. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "https://www.livetheresidency.com/vienna returned HTTP 404 on 2026-11-10. The parent program site https://www.livetheresidency.com/ is live. The Vienna-specific page was not replaced with a guessed URL. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "404"
   },
   {
@@ -2201,7 +2201,7 @@
     "source_url": "https://xyz.city/pop-up-villages",
     "verified_at": "2026-11-10",
     "verification_status": "unverified",
-    "verification_note": "TLS handshake failed from this environment on 2026-11-10 (several domains resolved through a 198.18.0.1 interceptor). Not treated as a dead site.",
+    "verification_note": "TLS handshake failed from this environment on 2026-11-10. Not treated as a dead site.",
     "http_status": ""
   },
   {
@@ -2516,7 +2516,7 @@
     "source_url": "https://hackerhouses.org/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {
@@ -2663,7 +2663,7 @@
     "source_url": "https://houses.vic.ceo/",
     "verified_at": "2026-11-10",
     "verification_status": "verified",
-    "verification_note": "Official URL returned an HTTP success on 2026-11-10. Description withheld on 2026-11-15: official site could not confirm it (see Notion internal notes).",
+    "verification_note": "Official URL returned an HTTP success on 2026-11-10. No official description was confirmed from the site, so the description field was left empty.",
     "http_status": "200"
   },
   {

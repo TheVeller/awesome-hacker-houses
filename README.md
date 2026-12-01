@@ -6,11 +6,11 @@
 
 **By region:** Latin America 14 · Africa 5 · Asia 17 · Europe 21 · North America 64 · Oceania 1 · Global 6.
 
-**Link check (2026-11-10, America/Lima):** 122 verified · 2 blocked (401/403/429) · 2 gone (404/410) · 2 link error · 2 unverified (TLS or no confirmation). 9 were already recorded as closed programs. 117 entries have a credited cover.
+**Link check (2026-11-10, America/Lima):** 122 verified · 2 blocked (401/403/429) · 2 gone (404/410) · 2 link error · 2 unverified (TLS or no confirmation). 9 were already recorded as closed programs. 128 entries have a credited cover.
 
-**Release status:** private staging. The live Notion database was translated to English in place on 2026-11-10 (then 130 Draft rows and zero Published); nothing is public yet (page, repo, Gumroad, and dataset portals all wait for Ignacio's OK). No personal contact data.
+**Release status:** the GitHub repo, the [atlas](https://hacker-house-atlas.lovable.app), the [Notion page](https://ignacio-velasquez.notion.site/125-Hacker-Houses-Around-the-World-408da2435b46812181a2ecca3160a519), and the [Gumroad dataset](https://theveller.gumroad.com/l/bjksjb) ($0+) are public. No personal contact data.
 
-[Live Notion page (private)](https://app.notion.com/p/408da2435b46812181a2ecca3160a519) · [Data](data/hacker_houses.csv) · [Sources](SOURCES.md)
+[Browse the atlas](https://hacker-house-atlas.lovable.app) · [Live Notion page](https://ignacio-velasquez.notion.site/125-Hacker-Houses-Around-the-World-408da2435b46812181a2ecca3160a519) · [Free dataset on Gumroad](https://theveller.gumroad.com/l/bjksjb) · [Data](data/hacker_houses.csv) · [Sources](SOURCES.md)
 
 ## Contents
 

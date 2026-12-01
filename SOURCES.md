@@ -13,12 +13,10 @@ Generated 2026-11-10 (America/Lima). Local English package only. Nothing was pub
 | Official websites and public event pages | official website | (per row `website` / `source_url`) | Each row cites at least one public source. New 2026-11-10 rows were added only after the official site was fetched successfully. |
 | Foundery.space | public directory | https://foundery.space/ | Opportunity directory (residencies and related programs). Used as a pointer (The Bridge); not scraped as a second dataset. |
 
-Prior local work (29 Oct 2026) is in `/workspace/directorios/hackerhouses/`. This package extends that snapshot. It does not invent rows or contact data.
-
 ## Image credits
 
 No stock photos and no generated images. Existing covers (og:image or a screenshot of the official site, dated 2026-10-29) were copied from the previous local repo into `assets/covers/`. Credits remain in `assets/covers/SOURCES.md`. New rows in this pass have no cover (gap).
 
 ## What was not added
 
-Candidates seen on public lists but left out of this snapshot are listed in `../../GAP-TABLE.md` (official URL missing, 404, out of scope, or unverified on 2026-11-10). Previously excluded and dead rows stay in the 29 Oct CSVs and were not quietly re-inserted.
+Candidates seen on public lists but left out of this snapshot (official URL missing, 404, out of scope, or unverified on 2026-11-10) were not added. Previously excluded and dead rows from the 29 Oct records were not quietly re-inserted.
