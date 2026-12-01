@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-10 (America/Lima)",
+  "generated": "2026-11-30 (America/Lima)",
   "product_name": "125+ Hacker Houses Around the World",
-  "total": 130,
+  "total": 128,
   "previous_snapshot_2026-10-29": 125,
   "added_2026-11-10": [
     "The Bridge",
@@ -12,28 +12,28 @@
   ],
   "descriptions_translated_to_english": 46,
   "by_verification_status": {
-    "verified": 122,
-    "link_error": 2,
     "blocked": 2,
     "gone": 2,
-    "unverified": 2
+    "link_error": 2,
+    "unverified": 1,
+    "verified": 121
   },
   "by_house_status": {
-    "unknown": 121,
-    "closed": 9
+    "closed": 9,
+    "unknown": 119
   },
   "by_type": {
     "Cohort": 24,
-    "Permanent": 76,
-    "Event / pop-up": 30
+    "Event / pop-up": 30,
+    "Permanent": 74
   },
   "by_region": {
-    "Global": 6,
-    "North America": 65,
-    "Europe": 21,
-    "Asia": 17,
-    "Latin America": 15,
     "Africa": 5,
+    "Asia": 17,
+    "Europe": 21,
+    "Global": 6,
+    "Latin America": 14,
+    "North America": 64,
     "Oceania": 1
   },
   "by_category": {
@@ -42,12 +42,12 @@
     "Coliving & Remote Work": 14,
     "Crypto & Web3": 23,
     "Deep Tech & Robotics": 16,
-    "Founders & Startups": 29,
+    "Founders & Startups": 27,
     "Pop-up Cities & Villages": 14,
     "Public Goods & Open Source": 1,
     "Students & Research": 10
   },
-  "countries": 34,
+  "countries": 35,
   "country_list": [
     "Argentina",
     "Australia",
@@ -59,6 +59,7 @@
     "Finland",
     "France",
     "Germany",
+    "Global",
     "Honduras",
     "India",
     "Indonesia",
@@ -84,7 +85,7 @@
     "United States",
     "Vietnam"
   ],
-  "covers": 117,
+  "covers": 128,
   "notion_read_only_2026-11-10": {
     "page": "https://app.notion.com/p/408da2435b46812181a2ecca3160a519",
     "database": "https://app.notion.com/p/81413ef32f244d75b57bb42c65c03a61",
@@ -103,5 +104,20 @@
     "published": 0,
     "schema": "English property names; option labels still Spanish pending browser pass",
     "checked": "2026-11-10 ~07:45 America/Lima"
+  },
+  "discarded_2026-11-30": {
+    "reason": "Ignacio: buscales lo faltante, si no encuentras eso ya descarta. No reliable official site + no honest official image (or confirmed closed).",
+    "removed": [
+      {
+        "slug": "casa-bernarda",
+        "name": "Casa Bernarda",
+        "website": "https://hackerhousemerida.com"
+      },
+      {
+        "slug": "satellite-sf",
+        "name": "Satellite SF",
+        "website": "https://satellitesf.com"
+      }
+    ]
   }
 }
