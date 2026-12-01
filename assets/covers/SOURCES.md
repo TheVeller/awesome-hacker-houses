@@ -152,3 +152,7 @@ Added official covers for all 13 houses that previously had none, following the 
 
 Houses now without a cover (2 of 130): casa-bernarda, satellite-sf.
 Cover count after this pass: 128/130.
+
+## 2026-11-30 later (America/Lima)
+
+Casa Bernarda and Satellite SF were discarded after a further official-source search. The directory is now 128 houses with 128 covers.

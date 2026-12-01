@@ -1,20 +1,20 @@
 # Awesome Hacker Houses: 125+ Hacker Houses Around the World
 
-> A curated list of **130 hacker houses, founder residencies and pop-up cities** where builders live and build together. Every entry has an official website (or the last recorded official URL), a short English description, a public source, and the date it was last checked.
+> A curated list of **128 hacker houses, founder residencies and pop-up cities** where builders live and build together. Every entry has an official website (or the last recorded official URL), a short English description, a public source, and the date it was last checked.
 
-**130 houses** · **34 countries** · Permanent 76 · Event / pop-up 30 · Cohort 24.
+**128 houses** · **34 countries** · Permanent 74 · Event / pop-up 30 · Cohort 24.
 
-**By region:** Latin America 15 · Africa 5 · Asia 17 · Europe 21 · North America 65 · Oceania 1 · Global 6.
+**By region:** Latin America 14 · Africa 5 · Asia 17 · Europe 21 · North America 64 · Oceania 1 · Global 6.
 
 **Link check (2026-11-10, America/Lima):** 122 verified · 2 blocked (401/403/429) · 2 gone (404/410) · 2 link error · 2 unverified (TLS or no confirmation). 9 were already recorded as closed programs. 117 entries have a credited cover.
 
-**Release status:** private staging. The live Notion database was translated to English in place on 2026-11-10 and now has 130 Draft rows and zero Published; nothing is public yet (page, repo, Gumroad, and dataset portals all wait for Ignacio's OK). No personal contact data.
+**Release status:** private staging. The live Notion database was translated to English in place on 2026-11-10 (then 130 Draft rows and zero Published); nothing is public yet (page, repo, Gumroad, and dataset portals all wait for Ignacio's OK). No personal contact data.
 
 [Live Notion page (private)](https://app.notion.com/p/408da2435b46812181a2ecca3160a519) · [Data](data/hacker_houses.csv) · [Sources](SOURCES.md)
 
 ## Contents
 
-- [🚀 Founders & Startups](#founders-startups) (29)
+- [🚀 Founders & Startups](#founders-startups) (27)
 - [🤖 AI](#ai) (18)
 - [⛓️ Crypto & Web3](#crypto-web3) (23)
 - [🏝️ Pop-up Cities & Villages](#pop-up-cities-villages) (14)
@@ -29,7 +29,7 @@
 
 ## 🚀 Founders & Startups
 
-Houses and residencies where startup founders live and build together. **29** in this snapshot.
+Houses and residencies where startup founders live and build together. **27** in this snapshot.
 
 | House | Location | Type | Description | Apply |
 |---|---|---|---|:-:|
@@ -41,7 +41,6 @@ Houses and residencies where startup founders live and build together. **29** in
 | [Antler Residency Singapore](https://www.antler.co/residency/singapore) | Singapore, Singapore | Cohort | Antler's founder residency in Singapore, offering capital, mentorship, and a global network to early-stage founders. | [apply](https://www.antler.co/residency/singapore) |
 | [Buildspace](https://buildspace.so) _(closed)_ | San Francisco, United States | Cohort | build your ideas for six weeks. | [apply](https://buildspace.so) |
 | [Capi House](https://www.capi.house) _(closed)_ | San Francisco, United States | Permanent | A home for immigrant founders | [apply](https://www.capi.house) |
-| [Casa Bernarda](https://hackerhousemerida.com) _(unverified)_ | Mérida, Mexico | Permanent | — | [apply](https://hackerhousemerida.com) |
 | [Founder Haus (Residency)](https://es.linkedin.com/posts/levivazquez_founderon-activity-7493303991720660992-1Z_T) | Ciudad de México, Mexico | Event / pop-up | A one-week residency in a shared house for founders during Mexico Tech Week (26 Oct–1 Nov 2026). | — |
 | [FoundHer House](https://www.foundherhouse.org) | San Francisco, United States | Permanent | A collaborative space where young women founders can innovate, connect, and build impactful startups. | [apply](https://www.foundherhouse.org) |
 | [Foundry Coliving](https://foundry.today) | San Francisco, United States | Cohort | Foundry is the residency for startup founders in San Francisco. Coliving hacker house with dinners, fitness, and demo days. | [apply](https://foundry.today) |
@@ -55,7 +54,6 @@ Houses and residencies where startup founders live and build together. **29** in
 | [Launch Mafia Hacker House](https://luma.com/launch-mafia) | Huancayo, Peru | Event / pop-up | Hacker house by Launch Mafia, the Arequipa indie hacker community that builds and launches SaaS without VCs. Huancayo edition, 22–25 Oct 2026. | — |
 | [Mission Control SF](https://www.missioncontrol.house) | San Francisco, United States | Permanent | Mission Control, a hacker house in San Francisco. | [apply](https://www.missioncontrol.house) |
 | [Recurse Center](https://www.recurse.com) | New York City, United States | Permanent | The Recurse Center is a self-directed, community-driven educational retreat for programmers in New York City. | [apply](https://www.recurse.com) |
-| [Satellite SF](https://satellitesf.com) | San Francisco, United States | Permanent | — | [apply](https://satellitesf.com) |
 | [Socratica](https://www.socratica.info) | Waterloo, Canada | Cohort | We host weekly co-working sessions for you to work on your passion projects with likeminded people. | [apply](https://www.socratica.info) |
 | [Startup Embassy](https://www.startupembassy.com) _(link_error)_ | Palo Alto, United States | Permanent | — | [apply](https://www.startupembassy.com) |
 | [The Bridge](https://www.join-thebridge.com/) | San Francisco, United States | Cohort | An 8-week residency in San Francisco where 50 non-US founders live in one house; the official site says the best teams can receive $250k. | [apply](https://www.join-thebridge.com/) |
@@ -222,7 +220,7 @@ Residencies and villages for public-goods and open-source builders. **1** in thi
 
 ## Data
 
-- CSV: [`data/hacker_houses.csv`](data/hacker_houses.csv) (130 rows, generated 2026-11-10).
+- CSV: [`data/hacker_houses.csv`](data/hacker_houses.csv) (128 rows, updated 2026-11-30).
 - JSON: [`data/hacker_houses.json`](data/hacker_houses.json)
 - Counts: [`data/COUNTS.json`](data/COUNTS.json)
 - Image credits: [`assets/covers/SOURCES.md`](assets/covers/SOURCES.md)
